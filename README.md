@@ -1,5 +1,18 @@
 📘 Projeto: Miniguia de Estudos — Engenharia de Dados
 
+## Teste com dados públicos
+
+O exercício prático lê o arquivo oficial de carga do ONS, verifica sua integridade e agrupa **96 observações horárias** de 1º de junho de 2024 por subsistema. Para o código SE, as 24 horas resultaram em **37.005,71 MWmed** de carga média. [Curva de carga do ONS](https://dados.ons.org.br/dataset/curva-carga)
+
+O script demonstra extração de um CSV, validação da chave subsistema/hora, conferência de cobertura e agregação com precisão decimal. O resultado inclui os quatro subsistemas e pode ser recalculado sem conta no NotebookLM. [Resultado da execução](validacao/resultado.json) · [Verificação no GitHub Actions](https://github.com/danielgermano-data/miniguia-engenharia-de-dados/actions/workflows/dados-publicos.yml)
+
+<details>
+<summary>Reproduzir com Python 3.12</summary>
+
+Baixe o [arquivo de entrada](https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/curva-carga-ho/CURVA_CARGA_2024.csv) como `CURVA_CARGA_2024.csv`. Na raiz do repositório, execute `python validacao/executar.py CURVA_CARGA_2024.csv`.
+
+</details>
+
 ## 📌 Contexto e Objetivos
 
 Este projeto tem como objetivo explorar e consolidar conhecimentos sobre **o papel do Engenheiro de Dados**, utilizando Inteligência Artificial como ferramenta de aprendizagem ativa através do NotebookLM.
